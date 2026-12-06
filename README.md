@@ -28,10 +28,8 @@ Hoje são **mais de 30 ferramentas** organizadas em uma aba só: **LF Tools**.
 ## 🚀 Comece em 2 minutos
 
 1. **Feche o Revit.**
-2. [Baixe a última versão](https://github.com/luisfernandoeng/LFTools-Releases/releases/latest) — escolha o instalador:
-   - **SingleUser** → instala só para você, sem precisar de administrador *(recomendado)*
-   - **MultiUser** → instala para todos os usuários da máquina (pede administrador)
-3. Execute o MSI e avance até o fim.
+2. [Baixe a última versão](https://github.com/luisfernandoeng/LFTools-Releases/releases/latest) — o arquivo **LFTools-&lt;versão&gt;.msi**.
+3. Execute o instalador único. Ele permite instalar só para você, sem administrador, ou escolher a instalação para todos os usuários nas opções avançadas (pede administrador).
 4. Abra o Revit → a aba **LF Tools** aparece na faixa de opções.
 
 > 💡 Quando sair uma versão nova, o LFTools avisa dentro do próprio Revit.
